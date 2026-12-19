@@ -1,4 +1,4 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import { Mail, Send, Copy, Check } from 'lucide-react';
 import { siteConfig } from '../config/site';
 import { buildWhatsAppUrl } from '../utils/whatsapp';
@@ -36,9 +36,9 @@ export default function FinalCtaSection() {
   );
 
   return (
-    <section id="contacto" className="scroll-mt-20 border-t border-[#60a5fa]/12 bg-[#071238] py-20">
+    <section id="contacto" className="bg-crimson-mesh scroll-mt-20 border-t border-orange-500/15 py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="overflow-hidden rounded-3xl border border-[#2ee8b7]/30 bg-gradient-to-br from-[#102466] via-[#0b1a4d] to-[#050c26] p-6 sm:p-10 lg:p-12">
+        <div className="fenix-card-3d overflow-hidden rounded-3xl !border-orange-500/35 p-6 sm:p-10 lg:p-12">
           <div className="grid items-start gap-10 lg:grid-cols-12">
             {/* Left CTA */}
             <div className="lg:col-span-6">
@@ -126,6 +126,7 @@ export default function FinalCtaSection() {
                     >
                       <option value="Página web para negocio">Página web para negocio (Presencia / Impulso)</option>
                       <option value="Catálogo con pedidos por WhatsApp">Catálogo con pedidos por WhatsApp (Venta)</option>
+                      <option value="Automatización o Bot con IA para redes/WhatsApp">Automatización / Bot con IA (Redes / WhatsApp)</option>
                       <option value="Aplicación o sistema a medida">Aplicación o sistema a medida</option>
                       <option value="Proyecto educativo interactivo">Proyecto educativo interactivo</option>
                       <option value="Todavía no lo sé, tengo una idea">Todavía no lo sé, tengo una idea</option>
@@ -150,7 +151,7 @@ export default function FinalCtaSection() {
                 <div className="mt-4 flex flex-col gap-2.5 sm:flex-row">
                   <button
                     type="submit"
-                    className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#facc15] to-[#2ee8b7] px-4 py-2.5 text-sm font-extrabold text-[#0b1a4d] shadow-[0_4px_0_#ca8a04] transition-all hover:brightness-105"
+                    className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#ff5a1f] via-[#f59e0b] to-[#facc15] px-4 py-2.5 text-sm font-extrabold text-[#040816] shadow-[0_8px_22px_-4px_rgba(255,90,31,0.55),0_3px_0_#b45309] transition-all hover:-translate-y-0.5 hover:brightness-110"
                   >
                     <Send className="h-4 w-4" />
                     Enviar por WhatsApp

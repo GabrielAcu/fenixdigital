@@ -12,7 +12,7 @@ export default function ProjectsPage() {
   const [selectedProject, setSelectedProject] = useState(null);
 
   useEffect(() => {
-    document.title = 'Proyectos Reales | GA Studio';
+    document.title = 'Proyectos Reales | Fénix Digital';
   }, []);
 
   const filtered = projects.filter((p) => {

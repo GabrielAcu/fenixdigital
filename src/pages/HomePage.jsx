@@ -19,7 +19,7 @@ export default function HomePage({ onTriggerSurprise, festiveMode }) {
   const featuredProjects = projects.filter((p) => p.featuredHome);
 
   useEffect(() => {
-    document.title = 'GA Studio | Páginas Web para Negocios que Necesitan Vender';
+    document.title = 'Fénix Digital | Páginas Web para Negocios que Necesitan Vender';
   }, []);
 
   return (

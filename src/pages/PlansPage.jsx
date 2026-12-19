@@ -14,7 +14,7 @@ export default function PlansPage() {
   const [showXmasDemo, setShowXmasDemo] = useState(inSeason);
 
   useEffect(() => {
-    document.title = 'Planes y Precios | GA Studio';
+    document.title = 'Planes y Precios | Fénix Digital';
   }, []);
 
   return (

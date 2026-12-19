@@ -4,18 +4,18 @@
   :root {
     --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     --font-display: 'Plus Jakarta Sans', 'Inter', sans-serif;
-    --navy-950: #04091e;
-    --navy-900: #060f30;
-    --navy-800: #0b1a4d;
-    --navy-700: #122870;
-    --mint: #2ee8b7;
-    --cta-yellow: #facc15;
-    --blue-glow: #2563eb;
+    --fenix-bg: #040816;
+    --fenix-surface: #0a122e;
+    --fenix-fire: #ff5a1f;
+    --fenix-amber: #f59e0b;
+    --fenix-gold: #facc15;
+    --fenix-cyan: #00d4ff;
+    --fenix-mint: #2ee8b7;
   }
 
   body {
     font-family: var(--font-sans);
-    background-color: #050c26;
+    background-color: #040816;
     color: #ffffff;
     overflow-x: hidden;
   }
@@ -25,28 +25,98 @@
   }
 }
 
-/* Fondo Azul Eléctrico Profundo con resplandores y trama sutil (inspirado en diseño2 y diseño3) */
+/* Fondo Cinematográfico Fénix Digital: profundidad 3D con aura fuego (izq) y neón cian (der) */
 .bg-hero-electric {
-  background-color: #050c26;
+  background-color: #040816;
   background-image:
-    radial-gradient(ellipse 65% 55% at 78% 28%, rgba(37, 99, 235, 0.36), transparent 68%),
-    radial-gradient(ellipse 48% 42% at 18% 72%, rgba(46, 232, 183, 0.14), transparent 68%),
-    radial-gradient(ellipse 40% 35% at 88% 85%, rgba(250, 204, 21, 0.12), transparent 65%),
-    radial-gradient(rgba(147, 197, 253, 0.16) 1px, transparent 1px);
+    radial-gradient(ellipse 58% 52% at 14% 26%, rgba(255, 90, 31, 0.24), transparent 68%),
+    radial-gradient(ellipse 56% 52% at 86% 24%, rgba(0, 212, 255, 0.24), transparent 68%),
+    radial-gradient(ellipse 46% 42% at 50% 88%, rgba(245, 158, 11, 0.14), transparent 70%),
+    radial-gradient(rgba(147, 197, 253, 0.14) 1px, transparent 1px);
   background-size: 100% 100%, 100% 100%, 100% 100%, 34px 34px;
 }
 
 .bg-crimson-mesh {
-  background-color: #060f30;
+  background-color: #050b1f;
   background-image:
-    radial-gradient(ellipse 55% 45% at 15% 20%, rgba(37, 99, 235, 0.22), transparent 70%),
-    radial-gradient(ellipse 45% 40% at 85% 78%, rgba(46, 232, 183, 0.1), transparent 70%);
+    radial-gradient(ellipse 52% 45% at 12% 22%, rgba(255, 90, 31, 0.15), transparent 70%),
+    radial-gradient(ellipse 52% 45% at 88% 78%, rgba(0, 212, 255, 0.15), transparent 70%);
 }
 
-.glass-card {
-  background: rgba(10, 22, 66, 0.78);
-  border: 1px solid rgba(96, 165, 250, 0.24);
-  backdrop-filter: blur(14px);
+/* Tarjeta 3D Fénix: profundidad multicapa, bisel superior luminoso y glow neón en hover */
+.glass-card,
+.fenix-card-3d {
+  background: linear-gradient(155deg, rgba(14, 24, 62, 0.92) 0%, rgba(7, 13, 36, 0.94) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  box-shadow:
+    0 22px 50px -18px rgba(0, 0, 0, 0.85),
+    0 0 0 1px rgba(255, 255, 255, 0.04) inset,
+    0 1px 0 0 rgba(255, 255, 255, 0.12) inset;
+  backdrop-filter: blur(16px);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.fenix-card-3d:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255, 138, 43, 0.55);
+  box-shadow:
+    0 30px 65px -16px rgba(0, 0, 0, 0.92),
+    -10px 8px 34px -12px rgba(255, 90, 31, 0.32),
+    10px -8px 34px -12px rgba(0, 212, 255, 0.28),
+    0 1px 0 0 rgba(255, 255, 255, 0.2) inset;
+}
+
+/* Anillo neón Fénix (fuego -> cian) alrededor del logo */
+.fenix-logo-ring {
+  padding: 2px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #ff5a1f 0%, #facc15 45%, #00d4ff 100%);
+  box-shadow:
+    0 0 22px rgba(255, 90, 31, 0.45),
+    0 0 28px rgba(0, 212, 255, 0.35);
+}
+
+/* Degradado de texto Fénix Neón */
+.fenix-text-fire {
+  background: linear-gradient(95deg, #facc15 0%, #ff8a1f 48%, #00d4ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Brasas y chispas neón vivas flotando */
+@keyframes emberFloat {
+  0% {
+    transform: translateY(0) translateX(0) scale(0.8);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.95;
+  }
+  80% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-110px) translateX(18px) scale(0.35);
+    opacity: 0;
+  }
+}
+
+.fenix-ember {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+  animation: emberFloat var(--dur, 5s) ease-in-out var(--delay, 0s) infinite;
+}
+
+.fenix-ember-fire {
+  background: #ff8a1f;
+  box-shadow: 0 0 14px 4px rgba(255, 90, 31, 0.65);
+}
+
+.fenix-ember-cyan {
+  background: #00d4ff;
+  box-shadow: 0 0 14px 4px rgba(0, 212, 255, 0.6);
 }
 
 @keyframes sparklePulse {
@@ -57,8 +127,8 @@
 .hero-sparkle {
   position: absolute;
   border-radius: 9999px;
-  background: #2ee8b7;
-  box-shadow: 0 0 18px 5px rgba(46, 232, 183, 0.55);
+  background: #ff8a1f;
+  box-shadow: 0 0 18px 5px rgba(255, 90, 31, 0.55);
   animation: sparklePulse 2.8s ease-in-out infinite;
 }
 
@@ -86,14 +156,8 @@
   96% { transform: rotate(2deg) translateY(0); }
 }
 
-.xl {
-  animation: xmasTwinkle 2s ease-in-out infinite;
-}
-
-.xs {
-  animation: xmasSwing 3.4s ease-in-out infinite;
-}
-
+.xl { animation: xmasTwinkle 2s ease-in-out infinite; }
+.xs { animation: xmasSwing 3.4s ease-in-out infinite; }
 .xmas-hang {
   position: absolute;
   top: 0;
@@ -101,21 +165,15 @@
   transform-origin: 50% 0;
   animation: xmasHangSway var(--d, 3.6s) ease-in-out var(--del, 0s) infinite;
 }
-
-.xmas-gift-svg {
-  animation: xmasGiftWobble 2.8s ease-in-out infinite;
-}
-
+.xmas-gift-svg { animation: xmasGiftWobble 2.8s ease-in-out infinite; }
 .xmas-gift-lid {
   transition: transform 0.32s cubic-bezier(0.2, 1.3, 0.4, 1);
   transform-origin: 65px 45px;
 }
-
 .group:hover .xmas-gift-lid,
 .is-opened .xmas-gift-lid {
   transform: translateY(-12px) rotate(-9deg);
 }
-
 .group:hover .xmas-gift-burst,
 .is-opened .xmas-gift-burst {
   opacity: 0.35;

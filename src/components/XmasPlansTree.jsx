@@ -1,4 +1,4 @@
-import { lazy, Suspense, useMemo, useState } from 'react';
+﻿import { lazy, Suspense, useMemo, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, CheckCircle2, Sparkles } from 'lucide-react';
 import {
@@ -25,7 +25,7 @@ const planGifts = [
     ],
     cta: 'Reclamar Regalo #1 por WhatsApp',
     waMsg:
-      '¡Hola Gabriel! Abrí el Regalo #1 del arbolito en GA Studio (Plan Presencia/Impulso) y quiero consultar para hacer mi página.',
+      '¡Hola Gabriel! Abrí el Regalo #1 del arbolito en Fénix Digital (Plan Presencia/Impulso) y quiero consultar para hacer mi página.',
     boxColor: ['#ff5969', '#cf122a', '#740615'],
     ribbonColor: ['#fff3b8', '#e0a932', '#885b08'],
   },
@@ -43,7 +43,7 @@ const planGifts = [
     ],
     cta: 'Reclamar Regalo #2 por WhatsApp',
     waMsg:
-      '¡Hola Gabriel! Abrí el Regalo #2 del arbolito en GA Studio (Plan Venta / Catálogo WhatsApp) y quiero consultar para mi tienda.',
+      '¡Hola Gabriel! Abrí el Regalo #2 del arbolito en Fénix Digital (Plan Venta / Catálogo WhatsApp) y quiero consultar para mi tienda.',
     boxColor: ['#ffe89c', '#d69b27', '#744c05'],
     ribbonColor: ['#ff5969', '#c8102e', '#6d0514'],
   },
@@ -61,7 +61,7 @@ const planGifts = [
     ],
     cta: 'Reclamar Regalo #3 por WhatsApp',
     waMsg:
-      '¡Hola Gabriel! Abrí el Regalo #3 del arbolito en GA Studio (Plan A Medida / Educativo) y quiero contarte mi idea.',
+      '¡Hola Gabriel! Abrí el Regalo #3 del arbolito en Fénix Digital (Plan A Medida / Educativo) y quiero contarte mi idea.',
     boxColor: ['#62dba0', '#13824c', '#053b1f'],
     ribbonColor: ['#fff3b8', '#e0a932', '#885b08'],
   },
@@ -106,7 +106,7 @@ export default function XmasPlansTree() {
         <div className="lg:col-span-6">
           <span className="inline-flex items-center gap-2 rounded-full border border-[#facc15]/55 bg-black/25 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#fde047]">
             <Sparkles className="h-3.5 w-3.5" />
-            Especial Navidad en GA Studio
+            Especial Navidad en Fénix Digital
           </span>
 
           <h2 className="mt-4 text-2xl font-extrabold tracking-tight text-white sm:text-4xl">

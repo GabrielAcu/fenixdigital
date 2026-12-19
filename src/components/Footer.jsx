@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Mail, Github, Linkedin, MessageCircle, MapPin } from 'lucide-react';
+import { Mail, Github, Linkedin, MessageCircle, MapPin, Instagram, Facebook } from 'lucide-react';
 import { siteConfig } from '../config/site';
 import { buildWhatsAppUrl } from '../utils/whatsapp';
 import { trackWhatsAppClick } from '../utils/analytics';
@@ -8,26 +8,30 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-blue-400/20 bg-[#04091e]">
+    <footer className="border-t border-orange-500/20 bg-[#030612]">
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-3">
           <div>
             <div className="flex items-center gap-3">
-              <img
-                src={siteConfig.avatarUrl}
-                alt="Foto de Gabriel Acuña — GA Studio"
-                className="h-10 w-10 rounded-full object-cover ring-2 ring-[#2ee8b7]/60"
-              />
+              <span className="fenix-logo-ring">
+                <img
+                  src={siteConfig.logoUrl}
+                  alt="Logo de Fénix Digital"
+                  className="h-11 w-11 rounded-full object-cover"
+                />
+              </span>
               <div>
-                <p className="font-extrabold text-white">{siteConfig.brandName}</p>
-                <p className="text-[11px] font-semibold uppercase tracking-wider text-[#2ee8b7]">
-                  Soluciones Web
+                <p className="font-extrabold text-white">
+                  Fénix <span className="text-[#00d4ff]">Digital</span>
+                </p>
+                <p className="text-[10px] font-bold uppercase tracking-wider text-[#ff8a1f]">
+                  {siteConfig.tagline}
                 </p>
               </div>
             </div>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-blue-100/75">
-              Diseño web profesional, catálogos con pedidos por WhatsApp, aplicaciones y proyectos
-              educativos interactivos. Trato directo con Gabriel.
+              Hacemos renacer tu negocio en digital: páginas web que venden, catálogos con WhatsApp,
+              sistemas a medida y automatización con IA. Trato directo con Gabriel.
             </p>
             <p className="mt-3 inline-flex items-center gap-1.5 text-xs text-blue-200/80">
               <MapPin className="h-3.5 w-3.5 text-[#2ee8b7]" />
@@ -94,11 +98,29 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3 pt-2">
                 <a
+                  href={siteConfig.contact.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram de Fénix Digital (@somosfenixdigital)"
+                  className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-orange-500/30 bg-[#0a122e] text-blue-100 transition-all hover:-translate-y-0.5 hover:border-[#ff8a1f] hover:text-[#ff8a1f] hover:shadow-[0_0_16px_rgba(255,90,31,0.4)]"
+                >
+                  <Instagram className="h-4 w-4" />
+                </a>
+                <a
+                  href={siteConfig.contact.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Facebook de Fénix Digital"
+                  className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-cyan-400/30 bg-[#0a122e] text-blue-100 transition-all hover:-translate-y-0.5 hover:border-[#00d4ff] hover:text-[#00d4ff] hover:shadow-[0_0_16px_rgba(0,212,255,0.4)]"
+                >
+                  <Facebook className="h-4 w-4" />
+                </a>
+                <a
                   href={siteConfig.contact.github}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="GitHub de Gabriel Acuña"
-                  className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-blue-400/25 bg-[#0b1a4d] text-blue-100 transition-colors hover:border-[#2ee8b7] hover:text-[#2ee8b7]"
+                  className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-blue-400/25 bg-[#0a122e] text-blue-100 transition-all hover:-translate-y-0.5 hover:border-[#00d4ff] hover:text-[#00d4ff]"
                 >
                   <Github className="h-4 w-4" />
                 </a>
@@ -107,7 +129,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="LinkedIn de Gabriel Acuña"
-                  className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-blue-400/25 bg-[#0b1a4d] text-blue-100 transition-colors hover:border-[#2ee8b7] hover:text-[#2ee8b7]"
+                  className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-blue-400/25 bg-[#0a122e] text-blue-100 transition-all hover:-translate-y-0.5 hover:border-[#00d4ff] hover:text-[#00d4ff]"
                 >
                   <Linkedin className="h-4 w-4" />
                 </a>

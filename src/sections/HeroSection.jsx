@@ -18,22 +18,31 @@ import TypewriterText from '../components/TypewriterText';
 import HeroShowcase from '../components/HeroShowcase';
 
 const heroPhrases = [
-  'profesional.',
   'que vende.',
+  'con sistemas e IA.',
   'a tu medida.',
-  'para crecer.',
+  'para renacer.',
 ];
 
 const heroChecks = [
-  'Diseño moderno y atractivo',
-  'Adaptado a móviles y computadoras',
-  'Optimizado para atraer clientes',
+  'Páginas web y catálogos con pedidos por WhatsApp',
+  'Sistemas a medida y automatización con IA',
+  'Diseño 3D moderno pensado para convertir visitas en clientes',
 ];
 
 const heroPillars = [
-  { icon: Zap, label: 'RÁPIDAS', color: 'text-[#facc15] border-[#facc15]/45' },
-  { icon: ShieldCheck, label: 'SEGURAS', color: 'text-[#2ee8b7] border-[#2ee8b7]/45' },
-  { icon: Users, label: 'ORIENTADAS', color: 'text-[#facc15] border-[#facc15]/45' },
+  { icon: Zap, label: 'WEB', color: 'text-[#ff8a1f] border-[#ff5a1f]/55 shadow-[0_0_24px_rgba(255,90,31,0.35)]' },
+  { icon: ShieldCheck, label: 'SISTEMAS', color: 'text-[#00d4ff] border-[#00d4ff]/55 shadow-[0_0_24px_rgba(0,212,255,0.35)]' },
+  { icon: Users, label: 'BOTS & IA', color: 'text-[#facc15] border-[#facc15]/55 shadow-[0_0_24px_rgba(250,204,21,0.35)]' },
+];
+
+const heroEmbers = [
+  { left: '8%', bottom: '18%', size: 5, dur: '5.2s', delay: '0s', type: 'fire' },
+  { left: '19%', bottom: '28%', size: 4, dur: '6.4s', delay: '1.2s', type: 'fire' },
+  { left: '34%', bottom: '12%', size: 6, dur: '5.8s', delay: '0.6s', type: 'fire' },
+  { left: '68%', bottom: '22%', size: 5, dur: '6.1s', delay: '1.7s', type: 'cyan' },
+  { left: '82%', bottom: '16%', size: 6, dur: '5.4s', delay: '0.3s', type: 'cyan' },
+  { left: '91%', bottom: '32%', size: 4, dur: '6.8s', delay: '2.1s', type: 'cyan' },
 ];
 
 export default function HeroSection({ onTriggerSurprise, festiveMode }) {
@@ -42,39 +51,58 @@ export default function HeroSection({ onTriggerSurprise, festiveMode }) {
 
   return (
     <section className="bg-hero-electric relative flex min-h-[calc(100svh-68px)] items-center overflow-hidden pb-16 pt-12 sm:pb-22 sm:pt-16">
-      {/* Ondas luminosas SVG propias (estilo diseño3) */}
+      {/* Ondas luminosas SVG Fénix Neón (fuego + cian eléctrico) */}
       <svg
         aria-hidden="true"
         viewBox="0 0 1440 700"
         preserveAspectRatio="none"
-        className="pointer-events-none absolute inset-0 h-full w-full opacity-75"
+        className="pointer-events-none absolute inset-0 h-full w-full opacity-85"
       >
         <defs>
           <linearGradient id="wave-cyan" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stopColor="#2ee8b7" stopOpacity="0" />
-            <stop offset="40%" stopColor="#38bdf8" stopOpacity="0.65" />
-            <stop offset="100%" stopColor="#2563eb" stopOpacity="0.1" />
+            <stop offset="0%" stopColor="#00d4ff" stopOpacity="0" />
+            <stop offset="45%" stopColor="#00d4ff" stopOpacity="0.8" />
+            <stop offset="100%" stopColor="#2ee8b7" stopOpacity="0.15" />
           </linearGradient>
           <linearGradient id="wave-gold" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stopColor="#2ee8b7" stopOpacity="0.1" />
-            <stop offset="65%" stopColor="#facc15" stopOpacity="0.8" />
-            <stop offset="100%" stopColor="#fde047" stopOpacity="0" />
+            <stop offset="0%" stopColor="#ff5a1f" stopOpacity="0.15" />
+            <stop offset="55%" stopColor="#ff8a1f" stopOpacity="0.88" />
+            <stop offset="100%" stopColor="#facc15" stopOpacity="0" />
           </linearGradient>
         </defs>
         <path
           d="M -40 580 C 320 680, 620 460, 1020 520 C 1220 550, 1360 440, 1480 320"
           fill="none"
           stroke="url(#wave-cyan)"
-          strokeWidth="2.5"
+          strokeWidth="2.8"
         />
         <path
           d="M 120 690 C 560 660, 860 600, 1260 410 C 1360 360, 1420 290, 1490 210"
           fill="none"
           stroke="url(#wave-gold)"
-          strokeWidth="2.5"
+          strokeWidth="2.8"
         />
-        <circle cx="1310" cy="90" r="170" fill="none" stroke="#38bdf8" strokeOpacity="0.18" strokeWidth="2" />
+        <circle cx="1310" cy="90" r="170" fill="none" stroke="#00d4ff" strokeOpacity="0.22" strokeWidth="2" />
+        <circle cx="90" cy="140" r="140" fill="none" stroke="#ff5a1f" strokeOpacity="0.16" strokeWidth="2" />
       </svg>
+
+      {/* Brasas y partículas neón flotantes con vida */}
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+        {heroEmbers.map((e, i) => (
+          <span
+            key={i}
+            className={`fenix-ember ${e.type === 'fire' ? 'fenix-ember-fire' : 'fenix-ember-cyan'}`}
+            style={{
+              left: e.left,
+              bottom: e.bottom,
+              width: `${e.size}px`,
+              height: `${e.size}px`,
+              '--dur': e.dur,
+              '--delay': e.delay,
+            }}
+          />
+        ))}
+      </div>
 
       {/* Adornos colgantes cuando el modo navideño está activo */}
       {festiveMode && (
@@ -119,20 +147,24 @@ export default function HeroSection({ onTriggerSurprise, festiveMode }) {
               </button>
             )}
 
-            <h1 className="text-4xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-[3.5rem]">
-              <span className="block">Diseño web</span>
-              <span className="mt-1 block h-[1.22em] whitespace-nowrap text-[#2ee8b7]">
+            <h1 className="text-4xl font-extrabold leading-[1.08] tracking-tight text-white drop-shadow-[0_6px_24px_rgba(0,0,0,0.75)] sm:text-5xl lg:text-[3.4rem]">
+              <span className="block">Hacé renacer tu negocio</span>
+              <span className="fenix-text-fire mt-1 block h-[1.22em] whitespace-nowrap">
                 <TypewriterText phrases={heroPhrases} />
               </span>
             </h1>
 
-            {/* Línea dorada firma (estilo diseño3) */}
-            <div className="mt-4 h-1 w-14 rounded-full bg-[#facc15]" aria-hidden="true" />
+            {/* Línea neón Fénix (fuego -> cian) */}
+            <div
+              className="mt-4 h-1 w-20 rounded-full bg-gradient-to-r from-[#ff5a1f] via-[#facc15] to-[#00d4ff] shadow-[0_0_16px_rgba(255,90,31,0.7)]"
+              aria-hidden="true"
+            />
 
             <p className="mt-4 max-w-lg text-base leading-relaxed text-blue-100/85 sm:text-lg">
-              Webs rápidas, seguras y orientadas a{' '}
-              <strong className="font-semibold text-[#2ee8b7]">captar clientes</strong>. Destacá en
-              Internet y convertí visitas en consultas por WhatsApp.
+              En <strong className="font-semibold text-white">Fénix Digital</strong> creamos webs,
+              sistemas y automatizaciones con IA para{' '}
+              <strong className="font-semibold text-[#00d4ff]">captar clientes reales</strong> y
+              convertir visitas en ventas por WhatsApp.
             </p>
 
             {/* 3 checks escaneables (estilo diseño2) */}

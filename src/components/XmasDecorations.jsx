@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+﻿import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Sparkles, X, Snowflake, Gift } from 'lucide-react';
@@ -223,7 +223,7 @@ export default function XmasDecorations({ festiveMode, setFestiveMode, triggerSi
               </Link>
 
               <WhatsAppButton
-                message="¡Hola Gabriel! Vi la ambientación navideña en GA Studio y me gustaría una página interactiva así."
+                message="¡Hola Gabriel! Vi la ambientación navideña en Fénix Digital y me gustaría una página interactiva así."
                 source="xmas_sleigh_banner"
                 variant="outline"
                 size="sm"

@@ -45,7 +45,7 @@ function AppShell() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col bg-[#050c26] text-white">
+    <div className="flex min-h-screen flex-col bg-[#040816] text-white">
       <ScrollProgress />
       <Navbar />
       <div className="flex-1">

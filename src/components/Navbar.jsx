@@ -17,24 +17,26 @@ export default function Navbar() {
   const isEduPage = location.pathname === '/educativo';
 
   return (
-    <header className="sticky top-0 z-50 border-b border-blue-400/20 bg-[#050c26]/92 backdrop-blur-xl">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-50 border-b border-orange-500/20 bg-[#040816]/88 shadow-[0_10px_35px_-12px_rgba(0,0,0,0.85)] backdrop-blur-xl">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         <Link
           to="/"
           onClick={() => setMenuOpen(false)}
           className="group flex items-center gap-3 focus:outline-none"
         >
-          <img
-            src={siteConfig.avatarUrl}
-            alt="Foto de Gabriel Acuña — GA Studio"
-            className="h-10 w-10 rounded-full object-cover shadow-lg shadow-blue-600/35 ring-2 ring-[#2ee8b7]/65 transition-transform duration-200 group-hover:scale-105"
-          />
+          <span className="fenix-logo-ring transition-transform duration-300 group-hover:scale-105">
+            <img
+              src={siteConfig.logoUrl}
+              alt="Logo de Fénix Digital — Web · Sistemas · IA"
+              className="h-10 w-10 rounded-full object-cover"
+            />
+          </span>
           <div className="leading-tight">
             <span className="block text-base font-extrabold tracking-tight text-white">
-              {siteConfig.brandName}
+              Fénix <span className="text-[#00d4ff]">Digital</span>
             </span>
-            <span className="block text-[10px] font-semibold uppercase tracking-[0.16em] text-[#2ee8b7]">
-              Soluciones Web
+            <span className="block text-[10px] font-bold uppercase tracking-[0.16em] text-[#ff8a1f]">
+              {siteConfig.tagline}
             </span>
           </div>
         </Link>

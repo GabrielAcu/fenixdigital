@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+﻿import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Monitor, Smartphone, ExternalLink } from 'lucide-react';
 import { projects } from '../data/projects';
@@ -93,7 +93,7 @@ export default function HeroShowcase() {
                     <motion.img
                       key={activeSite.id}
                       src={activeSite.image}
-                      alt={`Web real desarrollada por GA Studio: ${activeSite.name}`}
+                      alt={`Web real desarrollada por Fénix Digital: ${activeSite.name}`}
                       initial={{ opacity: 0, scale: 1.03 }}
                       animate={{ opacity: 1, scale: 1 }}
                       exit={{ opacity: 0, scale: 0.98 }}

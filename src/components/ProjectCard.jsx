@@ -8,7 +8,7 @@ export default function ProjectCard({ project, onSelect }) {
   const [imgFailed, setImgFailed] = useState(false);
 
   return (
-    <article className="group flex flex-col overflow-hidden rounded-2xl border border-[#60a5fa]/18 bg-[#0b1a4d]/90 transition-all duration-300 hover:-translate-y-1 hover:border-[#2ee8b7]/55 hover:shadow-2xl hover:shadow-black/40">
+    <article className="fenix-card-3d group flex flex-col overflow-hidden rounded-2xl">
       {/* Real Screenshot Preview */}
       <button
         type="button"

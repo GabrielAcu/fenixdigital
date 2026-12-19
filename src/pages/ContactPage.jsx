@@ -5,7 +5,7 @@ import FinalCtaSection from '../sections/FinalCtaSection';
 
 export default function ContactPage() {
   useEffect(() => {
-    document.title = 'Sobre mí, Preguntas Frecuentes y Contacto | GA Studio';
+    document.title = 'Sobre mí, Preguntas Frecuentes y Contacto | Fénix Digital';
   }, []);
 
   return (

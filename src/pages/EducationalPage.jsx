@@ -21,7 +21,7 @@ export default function EducationalPage() {
   const [livePreview, setLivePreview] = useState(false);
 
   useEffect(() => {
-    document.title = 'Proyectos Educativos Interactivos | GA Studio';
+    document.title = 'Proyectos Educativos Interactivos | Fénix Digital';
   }, []);
 
   return (
@@ -57,7 +57,7 @@ export default function EducationalPage() {
             </h1>
 
             <p className="mt-5 text-base leading-relaxed text-[#dbeafe] sm:text-lg">
-              En <strong className="text-[#ffffff]">GA Studio</strong> convertimos contenidos
+              En <strong className="text-[#ffffff]">Fénix Digital</strong> convertimos contenidos
               escolares en{' '}
               <strong className="font-semibold text-[#2ee8b7]">
                 herramientas digitales interactivas

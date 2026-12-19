@@ -1,4 +1,4 @@
-﻿import { Check, Info } from 'lucide-react';
+import { Check, Info } from 'lucide-react';
 import { siteConfig } from '../config/site';
 import { plansConfig } from '../data/plans';
 import WhatsAppButton from './WhatsAppButton';
@@ -6,10 +6,10 @@ import WhatsAppButton from './WhatsAppButton';
 export default function PlanCard({ plan }) {
   return (
     <div
-      className={`group relative flex h-full flex-col overflow-hidden rounded-2xl border transition-all duration-300 hover:-translate-y-1 ${
+      className={`fenix-card-3d group relative flex h-full flex-col overflow-hidden rounded-2xl ${
         plan.highlighted
-          ? 'border-[#2ee8b7]/75 bg-gradient-to-b from-[#102466] via-[#0b1a4d] to-[#071238] shadow-2xl shadow-black/40'
-          : 'border-[#60a5fa]/18 bg-[#0b1a4d]/90 hover:border-[#2ee8b7]/50'
+          ? '!border-[#ff8a1f]/75 !shadow-[0_28px_65px_-16px_rgba(0,0,0,0.9),0_0_32px_-8px_rgba(255,90,31,0.45)]'
+          : ''
       }`}
     >
       {plan.image && (

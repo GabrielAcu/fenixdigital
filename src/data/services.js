@@ -1,4 +1,4 @@
-export const services = [
+﻿export const services = [
   {
     id: 'paginas-web',
     icon: 'Globe',
@@ -88,7 +88,7 @@ export const whyUsPoints = [
   },
   {
     title: 'Comunicación directa con Gabriel',
-    description: 'En GA Studio hablás directo con quien diseña y programa tu proyecto, sin intermediarios ni vueltas.',
+    description: 'En Fénix Digital hablás directo con quien diseña y programa tu proyecto, sin intermediarios ni vueltas.',
   },
   {
     title: 'Pensado primero para celular',

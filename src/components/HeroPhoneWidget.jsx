@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   Scissors,
@@ -26,7 +26,7 @@ const demos = [
     ],
     ctaLabel: 'Enviar pedido por WhatsApp',
     waMessage:
-      '¡Hola Gabriel! Probé la demo de catálogo en GA Studio y quiero una tienda con pedidos por WhatsApp.',
+      '¡Hola Gabriel! Probé la demo de catálogo en Fénix Digital y quiero una tienda con pedidos por WhatsApp.',
   },
   {
     id: 'barberia',
@@ -41,7 +41,7 @@ const demos = [
     ],
     ctaLabel: 'Reservar por WhatsApp',
     waMessage:
-      '¡Hola Gabriel! Probé la demo interactiva de servicios en GA Studio y quiero una web así para mi negocio.',
+      '¡Hola Gabriel! Probé la demo interactiva de servicios en Fénix Digital y quiero una web así para mi negocio.',
   },
   {
     id: 'oficio',
@@ -56,7 +56,7 @@ const demos = [
     ],
     ctaLabel: 'Pedir presupuesto',
     waMessage:
-      '¡Hola Gabriel! Probé la demo para oficios en GA Studio y quiero una web para mostrar mis trabajos.',
+      '¡Hola Gabriel! Probé la demo para oficios en Fénix Digital y quiero una web para mostrar mis trabajos.',
   },
   {
     id: 'docente',
@@ -71,7 +71,7 @@ const demos = [
     ],
     ctaLabel: 'Crear proyecto educativo',
     waMessage:
-      '¡Hola Gabriel! Probé la demo educativa en GA Studio y tengo una idea para trabajar con mis alumnos.',
+      '¡Hola Gabriel! Probé la demo educativa en Fénix Digital y tengo una idea para trabajar con mis alumnos.',
   },
 ];
 

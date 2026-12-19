@@ -4,13 +4,13 @@ import { trackWhatsAppClick } from '../utils/analytics';
 
 const variants = {
   primary:
-    'bg-[#facc15] hover:bg-[#fde047] text-[#050c26] font-extrabold shadow-[0_6px_24px_rgba(250,204,21,0.35)] hover:-translate-y-0.5',
+    'bg-gradient-to-r from-[#ff5a1f] via-[#f59e0b] to-[#facc15] hover:brightness-110 text-[#040816] font-extrabold shadow-[0_10px_28px_-6px_rgba(255,90,31,0.55),0_3px_0_#b45309] hover:-translate-y-0.5',
   gradient:
-    'bg-gradient-to-r from-[#2ee8b7] to-[#38bdf8] hover:brightness-110 text-[#050c26] font-extrabold shadow-lg shadow-[#2ee8b7]/25',
+    'bg-gradient-to-r from-[#00d4ff] to-[#2ee8b7] hover:brightness-110 text-[#040816] font-extrabold shadow-[0_10px_28px_-6px_rgba(0,212,255,0.45)] hover:-translate-y-0.5',
   outline:
-    'border border-blue-400/35 bg-[#0b1a4d]/70 hover:border-[#2ee8b7]/70 hover:bg-[#102466] text-white font-semibold backdrop-blur-md',
+    'border border-cyan-400/35 bg-[#0a122e]/80 hover:border-[#ff8a1f]/75 hover:bg-[#131d47] text-white font-semibold shadow-[0_12px_28px_-12px_rgba(0,0,0,0.85)] backdrop-blur-md hover:-translate-y-0.5',
   edu:
-    'bg-[#facc15] hover:bg-[#fde047] text-[#050c26] font-extrabold shadow-lg shadow-[#facc15]/25',
+    'bg-gradient-to-r from-[#ff5a1f] to-[#facc15] hover:brightness-110 text-[#040816] font-extrabold shadow-[0_10px_24px_-6px_rgba(255,90,31,0.45)] hover:-translate-y-0.5',
 };
 
 export default function WhatsAppButton({
