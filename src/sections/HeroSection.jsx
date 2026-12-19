@@ -50,7 +50,25 @@ export default function HeroSection({ onTriggerSurprise, festiveMode }) {
   const inXmas = isChristmasSeason();
 
   return (
-    <section className="bg-hero-electric relative flex min-h-[calc(100svh-68px)] items-center overflow-hidden pb-16 pt-12 sm:pb-22 sm:pt-16">
+    <section className="bg-hero-electric relative flex min-h-[calc(100svh-68px)] items-center overflow-hidden pb-20 pt-12 sm:pb-24 sm:pt-16">
+      {/* Piso 3D en perspectiva futurista */}
+      <div aria-hidden="true" className="fenix-floor-grid" />
+
+      {/* PROTAGONISTA: Logo gigante del Fénix encendido en el fondo (ocupa ~55% de la escena con profundidad) */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 flex items-center justify-center overflow-hidden lg:justify-center"
+      >
+        <div className="relative h-[440px] w-[440px] sm:h-[580px] sm:w-[580px] lg:h-[680px] lg:w-[680px] lg:-translate-x-10">
+          <div className="absolute inset-8 rounded-full bg-gradient-to-tr from-[#ff5a1f]/35 via-[#facc15]/15 to-[#00d4ff]/35 blur-3xl" />
+          <img
+            src={siteConfig.logoUrl}
+            alt=""
+            className="fenix-bg-emblem h-full w-full object-contain opacity-[0.42] mix-blend-screen sm:opacity-[0.48]"
+          />
+        </div>
+      </div>
+
       {/* Ondas luminosas SVG Fénix Neón (fuego + cian eléctrico) */}
       <svg
         aria-hidden="true"

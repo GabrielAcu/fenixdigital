@@ -5,6 +5,7 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import WhatsAppFloat from './components/WhatsAppFloat';
 import ScrollProgress from './components/ScrollProgress';
+import FenixAtmosphere from './components/FenixAtmosphere';
 import HomePage from './pages/HomePage';
 import { siteConfig } from './config/site';
 
@@ -45,10 +46,11 @@ function AppShell() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col bg-[#040816] text-white">
+    <div className="relative flex min-h-screen flex-col bg-[#03050e] text-white">
+      <FenixAtmosphere />
       <ScrollProgress />
       <Navbar />
-      <div className="flex-1">
+      <div className="relative z-10 flex-1">
         <Suspense fallback={<PageFallback />}>
           <Routes>
             <Route

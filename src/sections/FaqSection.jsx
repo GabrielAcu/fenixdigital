@@ -7,7 +7,7 @@ export default function FaqSection() {
   const [openIndex, setOpenIndex] = useState(0);
 
   return (
-    <section id="preguntas" className="scroll-mt-20 border-t border-[#60a5fa]/12 bg-[#050c26] py-20">
+    <section id="preguntas" className="scroll-mt-20 border-t border-orange-500/20 bg-[#03050e] py-20">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Preguntas frecuentes"
@@ -15,13 +15,13 @@ export default function FaqSection() {
           subtitle="Las dudas que más consultan emprendedores, comercios y docentes antes de arrancar su proyecto."
         />
 
-        <div className="mt-10 space-y-3">
+        <div className="mt-10 space-y-3.5">
           {faqs.map((item, idx) => {
             const isOpen = openIndex === idx;
             return (
               <div
                 key={item.question}
-                className="overflow-hidden rounded-2xl border border-[#60a5fa]/18 bg-[#0b1a4d]/90"
+                className="fenix-card-3d overflow-hidden rounded-2xl"
               >
                 <button
                   type="button"
@@ -34,12 +34,12 @@ export default function FaqSection() {
                   </span>
                   <ChevronDown
                     className={`h-5 w-5 shrink-0 transition-transform duration-200 ${
-                      isOpen ? 'rotate-180 text-[#2ee8b7]' : 'text-[#93c5fd]'
+                      isOpen ? 'rotate-180 text-[#ff8a1f]' : 'text-[#00d4ff]'
                     }`}
                   />
                 </button>
                 {isOpen && (
-                  <div className="border-t border-[#60a5fa]/12 px-5 py-4 text-sm leading-relaxed text-[#dbeafe] sm:px-6">
+                  <div className="border-t border-orange-500/20 px-5 py-4 text-sm leading-relaxed text-slate-200 sm:px-6">
                     {item.answer}
                   </div>
                 )}

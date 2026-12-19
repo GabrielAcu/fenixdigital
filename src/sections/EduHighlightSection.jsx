@@ -9,12 +9,12 @@ export default function EduHighlightSection() {
   const planisferio = projects.find((p) => p.featuredEducational);
 
   return (
-    <section className="border-t border-[#60a5fa]/18 bg-gradient-to-b from-[#081442] via-[#071238] to-[#050c26] py-16">
+    <section className="relative bg-[#03050e] py-18">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="overflow-hidden rounded-3xl border border-[#2ee8b7]/30 bg-[#0b1a4d]/95 p-6 shadow-2xl shadow-black/35 sm:p-10">
+        <div className="fenix-card-3d overflow-hidden rounded-3xl !border-[#00d4ff]/35 p-6 sm:p-10">
           <div className="grid items-center gap-8 lg:grid-cols-12">
             <div className="lg:col-span-7">
-              <span className="inline-flex items-center gap-2 rounded-full border border-[#2ee8b7]/35 bg-[#2ee8b7]/12 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#2ee8b7]">
+              <span className="inline-flex items-center gap-2 rounded-full border border-[#00d4ff]/45 bg-[#00d4ff]/15 px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-[#00d4ff] shadow-[0_0_18px_-4px_rgba(0,212,255,0.5)]">
                 <GraduationCap className="h-4 w-4" />
                 Apartado especial para docentes
               </span>
