@@ -18,10 +18,10 @@ import TypewriterText from '../components/TypewriterText';
 import HeroShowcase from '../components/HeroShowcase';
 
 const heroPhrases = [
-  'con una web que vende.',
+  'con webs que venden.',
   'con sistemas e IA.',
   'en redes y WhatsApp.',
-  'sin límites.',
+  'con más clientes.',
 ];
 
 const heroChecks = [
@@ -165,9 +165,9 @@ export default function HeroSection({ onTriggerSurprise, festiveMode }) {
               </button>
             )}
 
-            <h1 className="text-4xl font-extrabold leading-[1.08] tracking-tight text-white drop-shadow-[0_6px_24px_rgba(0,0,0,0.75)] sm:text-5xl lg:text-[3.4rem]">
+            <h1 className="text-4xl font-extrabold leading-[1.1] tracking-tight text-white drop-shadow-[0_6px_24px_rgba(0,0,0,0.75)] sm:text-5xl lg:text-[3.25rem]">
               <span className="block">Hacé renacer tu negocio</span>
-              <span className="fenix-text-fire mt-1 block h-[1.22em] whitespace-nowrap">
+              <span className="fenix-text-fire mt-1.5 block min-h-[1.3em] text-3xl sm:text-4xl lg:text-[2.65rem]">
                 <TypewriterText phrases={heroPhrases} />
               </span>
             </h1>
