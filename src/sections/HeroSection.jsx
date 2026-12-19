@@ -18,10 +18,10 @@ import TypewriterText from '../components/TypewriterText';
 import HeroShowcase from '../components/HeroShowcase';
 
 const heroPhrases = [
-  'que vende.',
+  'con una web que vende.',
   'con sistemas e IA.',
-  'a tu medida.',
-  'para renacer.',
+  'en redes y WhatsApp.',
+  'sin límites.',
 ];
 
 const heroChecks = [
